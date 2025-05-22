@@ -4,4 +4,5 @@
 
 python predict_system.py 即可体验
 
-
+** 注：如果去除初始化過程中遇見的提醒
+執行 python rm_onnx_node.py 從而移除onnx模型中無用的節點
