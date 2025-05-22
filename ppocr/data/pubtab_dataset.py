@@ -14,14 +14,14 @@
 import numpy as np
 import os
 import random
-from paddle.io import Dataset
+# from paddle.io import Dataset
 import json
 from copy import deepcopy
 
 from .imaug import transform, create_operators
 
 
-class PubTabDataSet(Dataset):
+class PubTabDataSet: #(Dataset):
     def __init__(self, config, mode, logger, seed=None):
         super(PubTabDataSet, self).__init__()
         self.logger = logger

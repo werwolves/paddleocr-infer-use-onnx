@@ -24,7 +24,7 @@ import os
 import os.path as osp
 import numpy as np
 import cv2
-import paddle
+# import paddle
 import pyclipper
 
 

@@ -14,8 +14,8 @@
 
 import os
 import numpy as np
-import paddle
-from paddle.nn import functional as F
+# import paddle
+# from paddle.nn import functional as F
 import re
 import json
 
@@ -201,8 +201,8 @@ class CTCLabelDecode(BaseRecLabelDecode):
     def __call__(self, preds, label=None, return_word_box=False, *args, **kwargs):
         if isinstance(preds, tuple) or isinstance(preds, list):
             preds = preds[-1]
-        if isinstance(preds, paddle.Tensor):
-            preds = preds.numpy()
+        # if isinstance(preds, paddle.Tensor):
+        #     preds = preds.numpy()
         preds_idx = preds.argmax(axis=2)
         preds_prob = preds.max(axis=2)
         text = self.decode(

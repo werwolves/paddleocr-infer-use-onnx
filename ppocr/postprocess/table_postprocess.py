@@ -13,7 +13,7 @@
 # limitations under the License.
 
 import numpy as np
-import paddle
+# import paddle
 
 from .rec_postprocess import AttnLabelDecode
 

@@ -12,7 +12,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 import numpy as np
-import paddle
+# import paddle
 from ppocr.utils.utility import load_vqa_bio_label_maps
 
 

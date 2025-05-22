@@ -19,7 +19,7 @@ from __future__ import print_function
 import numpy as np
 from .locality_aware_nms import nms_locality
 import cv2
-import paddle
+# import paddle
 
 import os
 from ppocr.utils.utility import check_install

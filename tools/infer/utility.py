@@ -17,11 +17,11 @@ import os
 import sys
 import cv2
 import numpy as np
-import paddle
+# import paddle
 import PIL
 from PIL import Image, ImageDraw, ImageFont
 import math
-from paddle import inference
+# from paddle import inference
 import random
 import yaml
 from ppocr.utils.logging import get_logger

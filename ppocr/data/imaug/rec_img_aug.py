@@ -28,7 +28,7 @@ from .abinet_aug import (
     SVTRDeterioration,
     ParseQDeterioration,
 )
-from paddle.vision.transforms import Compose
+# from paddle.vision.transforms import Compose
 
 
 class RecAug(object):

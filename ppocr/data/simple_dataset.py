@@ -18,11 +18,11 @@ import os
 import json
 import random
 import traceback
-from paddle.io import Dataset
+# from paddle.io import Dataset
 from .imaug import transform, create_operators
 
 
-class SimpleDataSet(Dataset):
+class SimpleDataSet: #(Dataset):
     def __init__(self, config, mode, logger, seed=None):
         super(SimpleDataSet, self).__init__()
         self.logger = logger

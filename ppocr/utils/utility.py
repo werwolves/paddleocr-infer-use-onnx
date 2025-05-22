@@ -17,7 +17,7 @@ import os
 import cv2
 import random
 import numpy as np
-import paddle
+# import paddle
 import importlib.util
 import sys
 import subprocess

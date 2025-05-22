@@ -25,13 +25,13 @@ import json
 import pickle
 import random
 import traceback
-import paddle
-from paddle.io import Dataset
+# import paddle
+# from paddle.io import Dataset
 from .imaug.label_ops import LatexOCRLabelEncode
 from .imaug import transform, create_operators
 
 
-class LaTeXOCRDataSet(Dataset):
+class LaTeXOCRDataSet: #(Dataset):
     def __init__(self, config, mode, logger, seed=None):
         super(LaTeXOCRDataSet, self).__init__()
         self.logger = logger

@@ -13,12 +13,12 @@
 # limitations under the License.
 import numpy as np
 import os
-from paddle.io import Dataset
+# from paddle.io import Dataset
 from .imaug import transform, create_operators
 import random
 
 
-class PGDataSet(Dataset):
+class PGDataSet: #(Dataset):
     def __init__(self, config, mode, logger, seed=None):
         super(PGDataSet, self).__init__()
 

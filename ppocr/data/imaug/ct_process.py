@@ -14,13 +14,13 @@
 
 import os
 import cv2
-import paddle
+# import paddle
 import random
 import pyclipper
 import numpy as np
 from PIL import Image
 
-import paddle.vision.transforms as transforms
+# import paddle.vision.transforms as transforms
 
 from ppocr.utils.utility import check_install
 

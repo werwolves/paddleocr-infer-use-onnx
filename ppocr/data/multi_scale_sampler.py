@@ -1,12 +1,12 @@
-from paddle.io import Sampler
-import paddle.distributed as dist
+# from paddle.io import Sampler
+# import paddle.distributed as dist
 
 import numpy as np
 import random
 import math
 
 
-class MultiScaleSampler(Sampler):
+class MultiScaleSampler:#(Sampler):
     def __init__(
         self,
         data_source,

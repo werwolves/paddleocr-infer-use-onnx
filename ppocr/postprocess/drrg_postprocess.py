@@ -20,7 +20,7 @@ import functools
 import operator
 
 import numpy as np
-import paddle
+# import paddle
 from numpy.linalg import norm
 import cv2
 

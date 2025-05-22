@@ -20,7 +20,7 @@ import os
 import sys
 import logging
 import functools
-import paddle.distributed as dist
+# import paddle.distributed as dist
 
 logger_initialized = {}
 
@@ -57,7 +57,8 @@ def get_logger(name="ppocr", log_file=None, log_level=logging.DEBUG, log_ranks="
     stream_handler = logging.StreamHandler(stream=sys.stdout)
     stream_handler.setFormatter(formatter)
     logger.addHandler(stream_handler)
-    if log_file is not None and dist.get_rank() == 0:
+    # if log_file is not None and dist.get_rank() == 0:
+    if log_file is not None:
         log_file_folder = os.path.split(log_file)[0]
         os.makedirs(log_file_folder, exist_ok=True)
         file_handler = logging.FileHandler(log_file, "a")
@@ -69,10 +70,11 @@ def get_logger(name="ppocr", log_file=None, log_level=logging.DEBUG, log_ranks="
     elif isinstance(log_ranks, int):
         log_ranks = [log_ranks]
 
-    if dist.get_rank() in log_ranks:
-        logger.setLevel(log_level)
-    else:
-        logger.setLevel(logging.ERROR)
+    logger.setLevel(log_level)
+    # if dist.get_rank() in log_ranks:
+    #     logger.setLevel(log_level)
+    # else:
+    #     logger.setLevel(logging.ERROR)
     logger_initialized[name] = True
     logger.propagate = False
     return logger

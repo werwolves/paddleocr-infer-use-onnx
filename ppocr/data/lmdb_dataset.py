@@ -14,7 +14,7 @@
 import numpy as np
 import io
 import os
-from paddle.io import Dataset
+# from paddle.io import Dataset
 import lmdb
 import cv2
 import string
@@ -24,7 +24,7 @@ from PIL import Image
 from .imaug import transform, create_operators
 
 
-class LMDBDataSet(Dataset):
+class LMDBDataSet: # (Dataset):
     def __init__(self, config, mode, logger, seed=None):
         super(LMDBDataSet, self).__init__()
 
