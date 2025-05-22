@@ -308,19 +308,14 @@ def main(args):
 
 
 if __name__ == "__main__":
-    args = utility.parse_args()
-    if args.use_mp:
-        p_list = []
-        total_process_num = args.total_process_num
-        for process_id in range(total_process_num):
-            cmd = (
-                [sys.executable, "-u"]
-                + sys.argv
-                + ["--process_id={}".format(process_id), "--use_mp={}".format(False)]
-            )
-            p = subprocess.Popen(cmd, stdout=sys.stdout, stderr=sys.stdout)
-            p_list.append(p)
-        for p in p_list:
-            p.wait()
-    else:
-        main(args)
+    import yaml,argparse
+    config_file = "config_server.yaml"
+    with open(config_file,'r',encoding='utf-8') as reader:
+        yaml_config = yaml.safe_load(reader)
+    
+    default_args = utility.parse_args()
+    default_args = vars(default_args)
+    default_args.update(yaml_config)
+    args = argparse.Namespace(**default_args)
+
+    main(args)
